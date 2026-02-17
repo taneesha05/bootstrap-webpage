@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>PinkBlush Hair Dyes</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .hero {
+            background: linear-gradient(to right, #ff9ecf, #ff4fa3);
+            color: white;
+            padding: 100px 0;
+            text-align: center;
+        }
+
+        .section-padding {
+            padding: 70px 0;
+        }
+
+        .pink-card {
+            background-color: #fff0f6;
+            border: none;
+            transition: 0.3s;
+        }
+
+        .pink-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 20px rgba(255, 105, 180, 0.3);
+        }
+
+        footer {
+            background-color: #ff4fa3;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        .navbar {
+            background-color: #ff4fa3 !important;
+        }
+
+        .btn-pink {
+            background-color: white;
+            color: #ff4fa3;
+            font-weight: 600;
+        }
+
+        .btn-pink:hover {
+            background-color: #ffe6f2;
+        }
+    </style>
+</head>
+<body>
+
+<!-- 💖 Navigation Bar -->
+<nav class="navbar navbar-expand-lg navbar-dark">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">PinkBlush</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#shades">Shades</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- 💕 Hero Section -->
+<section id="home" class="hero">
+    <div class="container">
+        <h1 class="display-4 fw-bold">Glow Different. Glow Pink.</h1>
+        <p class="lead">Trendy, Safe & Stunning Hair Dye Shades 💗</p>
+        <button class="btn btn-pink btn-lg">Shop Now</button>
+    </div>
+</section>
+
+<!-- 💅 Shades Section -->
+<section id="shades" class="section-padding">
+    <div class="container">
+        <h2 class="text-center mb-5">Our Cutest Shades</h2>
+
+        <div class="row">
+
+            <div class="col-md-4 col-12 mb-4">
+                <div class="card pink-card text-center p-3">
+                    <img src="https://via.placeholder.com/400x250/ff69b4/ffffff" class="card-img-top rounded">
+                    <div class="card-body">
+                        <h5 class="card-title">Bubblegum Pink</h5>
+                        <p class="card-text">Soft, playful and totally aesthetic.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 col-12 mb-4">
+                <div class="card pink-card text-center p-3">
+                    <img src="https://via.placeholder.com/400x250/ff4fa3/ffffff" class="card-img-top rounded">
+                    <div class="card-body">
+                        <h5 class="card-title">Rose Gold</h5>
+                        <p class="card-text">Elegant and classy with a pink touch.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 col-12 mb-4">
+                <div class="card pink-card text-center p-3">
+                    <img src="https://via.placeholder.com/400x250/f78fb3/ffffff" class="card-img-top rounded">
+                    <div class="card-body">
+                        <h5 class="card-title">Cotton Candy</h5>
+                        <p class="card-text">Sweet, dreamy and Instagram-ready 💕</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- 🌸 About Section -->
+<section id="about" class="bg-light section-padding">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <h2>About PinkBlush</h2>
+                <p>
+                    PinkBlush offers ammonia-free, cruelty-free and long-lasting
+                    hair dyes designed for bold girls who love expressing themselves.
+                    Safe, vibrant and totally glam ✨
+                </p>
+            </div>
+            <div class="col-md-6">
+                <img src="https://via.placeholder.com/500x300/ffc0cb/ffffff" class="img-fluid rounded">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 💌 Contact Section -->
+<section id="contact" class="section-padding">
+    <div class="container">
+        <h2 class="text-center mb-4">Contact Us</h2>
+
+        <div class="row">
+            <div class="col-md-6">
+                <input type="text" class="form-control mb-3" placeholder="Tanisha">
+                <input type="email" class="form-control mb-3" placeholder="singhtanisha@gmail,com">
+                <textarea class="form-control mb-3" rows="4" placeholder="thankyou"></textarea>
+                <button class="btn btn-danger">Send Message</button>
+            </div>
+
+            <div class="col-md-6">
+                <h5>Our Studio</h5>
+                <p>Mumbai, India</p>
+                <p>Email: support@pinkblush.com</p>
+                <p>Phone: +91-XXXXXXXXXX</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 💖 Footer -->
+<footer>
+    © 2026 PinkBlush Hair Dyes | Made with 💗
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
